@@ -1,0 +1,41 @@
+#skribbl-suggestions {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    overflow-y: auto;
+    background: #ffffff !important; /* enforce white background */
+    color: #000000 !important;      /* enforce black text by default */
+    padding: 8px;
+    font-size: 12px;
+    border-radius: 4px;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+    z-index: 9999;
+    line-height: 1.4;
+}
+
+#skribbl-suggestions .title {
+    font-weight: bold;
+    margin-bottom: 4px;
+    color: #000000 !important;
+    border-bottom: 1px solid #333;
+    padding-bottom: 2px;
+}
+
+#skribbl-suggestions .suggestion-item {
+    color: #000000 !important; /* ensure black default */
+    cursor: pointer;
+    margin-right: 3px;
+    display: inline; /* inline so commas are outside span */
+}
+
+#skribbl-suggestions .suggestion-item:hover {
+    color: #0000ff !important; /* blue on hover */
+}
+
+/* Ensure commas inherit black color */
+#skribbl-suggestions .comma {
+    color: #000000 !important;
+}
